@@ -52,4 +52,4 @@ const project = getProject('--Animation name--', {
 });
 ````
 
-Good luck!!! :)
+Enjoy! :)
