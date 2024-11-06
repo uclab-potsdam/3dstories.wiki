@@ -8,4 +8,7 @@
 * Alternatively, create a 3D model from scratch if you know how.
 3. Import the model into Blender.
 4. Apply the Decimate Modifier to reduce the number of vertices (should be less than 10K).
-5. **Adjust texture size:** The maximum recommended texture size is 2048x2048px (use Photoshop for this).
+5. Adjust texture size: The maximum recommended texture size is 2048x2048px (use Photoshop for this).
+6. Export your model in gLTF format (.glb/.gltf).
+* Don't forget to activate the “Compression” checkbox.
+7. Check the model using one of the gLTF viewer apps:
