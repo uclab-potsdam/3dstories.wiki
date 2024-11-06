@@ -1,4 +1,4 @@
-# How to Create Your 3D Story (Step-by-Step User Manual)
+# How to Create Your 3D Story (Step-by-Step User Guide)
 
 ## Preparing the Model
 
