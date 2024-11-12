@@ -64,7 +64,7 @@ Theatre JS is a handy framework for creating animations based on a JSON file. Fo
 ![export snapshot](https://github.com/user-attachments/assets/e6144979-467b-4aae-a67f-926f2118d43c)
 3. Press the button to generate the JSON file.
 
-
+![armor](https://github.com/user-attachments/assets/dda6af8c-0a5f-4709-bc49-7f40090038f5)
 4. Import the JSON file to the 3D object page and insert the imported name here (jsonFileName):
 ```bash
 const project = getProject('--Animation name--', {
