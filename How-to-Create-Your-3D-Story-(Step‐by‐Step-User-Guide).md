@@ -7,7 +7,9 @@
 * You can also check the [Sketchfab library](https://sketchfab.com/feed).
 * Alternatively, create a 3D model from scratch if you know how.
 3. Import the model into Blender.
+![Untitled22](https://github.com/user-attachments/assets/2e192199-7a67-4457-9645-0fc9e108c93f)
 4. Apply the Decimate Modifier to reduce the number of vertices (should be less than 10K).
+
 5. Adjust texture size: The maximum recommended texture size is 2048x2048px (use Photoshop for this).
 6. Export your model into gLTF format (.glb/.gltf).
 * Activate the “Compression” checkbox.
