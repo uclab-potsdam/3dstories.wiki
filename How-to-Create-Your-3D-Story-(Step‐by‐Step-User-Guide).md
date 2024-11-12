@@ -43,8 +43,12 @@ Similar to modern applications using a timeline approach, like After Effects or 
 Theatre JS is a handy framework for creating animations based on a JSON file. For more information, visit [Theatre JS Documentation](https://www.theatrejs.com/docs/latest/getting-started/with-react-three-fiber).
 
 1. Set up the initial position of the 3D object.
+
+![props](https://github.com/user-attachments/assets/cd2e73ad-48fd-4a08-81f4-c1ba00bf1f77)
+
 2. Create the first keyframe using the props keyframe indicator. It will create three keyframes for Position, Rotation, and Scale values.
 * Tip: It's better to use the props keyframe indicator/button rather than Position, Rotation, and Scale separately. This way, the animation can be adjusted on any keyframe. For example, if you decide to add a Scale animation to an existing Rotation animation.
+
 3. Ensure the initial position of the object before starting the animation process is `[0, 0, 0]`. It can be adjusted after finishing the animation with screen query rules.
 4. Move the model like in any 3D application by clicking on the camera icon. This will open a window with the gizmo control tool.
 5. Scroll to the next text section, press the props button, and refine the position of the 3D object. Repeat this procedure for all slides. Theatre JS will handle the transitions between keyframes. For more information, please visit the [Theatre JS official website](https://www.theatrejs.com/).
