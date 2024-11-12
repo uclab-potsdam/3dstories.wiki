@@ -21,6 +21,9 @@
 - [glTF Report](https://gltf.report/)
 - [glTF Viewer from React Three Fiber](https://gltf.pmnd.rs/)
 - [Simple glTF Viewer](https://gltf-viewer.donmccurdy.com/)
+
+![Model_comps](https://github.com/user-attachments/assets/45619698-2351-454e-bca8-b11127ca472c)
+
 8. Integrate the model into the "modelComp" folder.
 
 ## Write Your Story
