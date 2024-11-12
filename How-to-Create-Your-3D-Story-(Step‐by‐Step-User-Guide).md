@@ -50,7 +50,10 @@ Theatre JS is a handy framework for creating animations based on a JSON file. Fo
 * Tip: It's better to use the props keyframe indicator/button rather than Position, Rotation, and Scale separately. This way, the animation can be adjusted on any keyframe. For example, if you decide to add a Scale animation to an existing Rotation animation.
 
 3. Ensure the initial position of the object before starting the animation process is `[0, 0, 0]`. It can be adjusted after finishing the animation with screen query rules.
-4. Move the model like in any 3D application by clicking on the camera icon. This will open a window with the gizmo control tool.
+
+![create_a_snapshot](https://github.com/user-attachments/assets/a9923cb3-43e4-45d9-8b34-2b2cd01eadb7)
+4. Move the model like in any 3D application by clicking on the camera icon (create a snapshot). This will open a window with the gizmo control tool.
+
 5. Scroll to the next text section, press the props button, and refine the position of the 3D object. Repeat this procedure for all slides. Theatre JS will handle the transitions between keyframes. For more information, please visit the [Theatre JS official website](https://www.theatrejs.com/).
 
 ## Export the JSON File
